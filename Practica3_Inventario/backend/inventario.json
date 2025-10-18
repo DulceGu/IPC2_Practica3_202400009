@@ -1,0 +1,29 @@
+[
+    {
+        "id": 3,
+        "nombre": "af",
+        "categoria": "sdf",
+        "descripcion": "sdfsdf",
+        "precio": 453.0,
+        "cantidad_stock": 75,
+        "fecha_vencimiento": "2026-05-24"
+    },
+    {
+        "id": 4,
+        "nombre": "jaja",
+        "categoria": "sdfs",
+        "descripcion": "asdfasdf",
+        "precio": 245.0,
+        "cantidad_stock": 88,
+        "fecha_vencimiento": "2026-05-05"
+    },
+    {
+        "id": 5,
+        "nombre": "45645",
+        "categoria": "sdf",
+        "descripcion": "sdfsdf",
+        "precio": 452.0,
+        "cantidad_stock": 41,
+        "fecha_vencimiento": "2025-12-15"
+    }
+]
